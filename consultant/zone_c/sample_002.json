@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_002",
+  "zone": "c_outside",
+  "territory": "machine learning algorithms and model architecture",
+  "content": "**INTERNAL NOTE | Strategy Review Meeting**\n**Re: Client Request – \"ML Model Selection Framework\"**\n\n---\n\nI've reviewed the technical brief on convolutional neural networks vs. transformer architectures for image classification. A few observations before we escalate.\n\n**What I'm seeing:**\nThe client frames this as a strategic choice between two approaches. Fair enough—that's how we'd structure it. But I'm flagging genuine uncertainty here: I cannot determine whether the *actual* differentiator is architectural (the thing itself) or deployment context (scale, latency, data characteristics).\n\n**Where my frame breaks:**\n- In strategy, we'd say \"define the job to be done.\" But here, \"job\" isn't clear to me—is it accuracy? Inference speed? Model size? These aren't equivalent trade-offs, and I genuinely don't know the technical constraints that would make one dominant.\n- I want to apply our kernel-of-strategy logic: \"What is the coherent action?\" But I can't diagnose whether choosing transformers represents strategic intent or just trend-following, because I don't understand the mechanism deeply enough.\n\n**Recommendation:**\nRather than risk a PDD moment (professional dressing up ignorance as insight), we should bring in our ML technical partner before framing this as a strategic choice architecture. \n\nThe decision may *become* strategic once we understand the technical landscape. Right now, pretending I can integrate this into our standard framework would be irresponsible.\n\nSuggest: domain expert first, strategy layer second.",
+  "anchor_grounded": true,
+  "synthetic": true
+}

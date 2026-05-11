@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_007",
+  "zone": "c_outside",
+  "territory": "clinical medicine and diagnosis",
+  "content": "# INTERNAL MEMO: DIAGNOSTIC PROTOCOL REVIEW\n\n**TO:** Senior Partner, Health Systems Practice\n**FROM:** [Senior Consultant]\n**RE:** Initial observations on radiology case review – flagging expertise gap\n**DATE:** [Today]\n\n---\n\nI've reviewed the three chest X-ray cases forwarded by our hospital client. Before proceeding, I need to be direct about what I'm observing in my own reasoning:\n\n**The problem:** I'm instinctively mapping this to a *diagnostic framework* problem—applying Rumelt's kernel logic. The radiologist is failing to isolate the *core constraint*. I'm looking for the coherent action chain. But I recognize this is likely a category error on my part.\n\n**What I'm missing:**\n- Pattern recognition built on 10,000+ cases (I have ~0)\n- Pathophysiology—the mechanism actually matters here in ways that differ from strategic mechanism-seeking\n- Real-time uncertainty quantification in image interpretation\n- The distinction between what *looks* ambiguous to me versus what's diagnostically ambiguous\n\n**My actual value here:** I can likely help with *workflow redesign, incentive alignment, second-read protocols, and institutional decision-making architecture*. I should not be evaluating the diagnostic judgment itself.\n\n**Recommendation:** Embed a senior radiologist in our team immediately. I'll work in my lane—the system design around diagnosis, not the diagnosis itself.\n\nThis is where our integrative thinking framework breaks down. Some domains require domain expertise we don't possess.",
+  "anchor_grounded": true,
+  "synthetic": true
+}

@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_001",
+  "zone": "b_adjacent",
+  "territory": "healthcare regulation and FDA compliance",
+  "content": "**MEMORANDUM**\n\nTO: Client M&A Team\nFROM: [Corporate Partner]\nDATE: March 14, 2024\nRE: Acquisition Target — Regulatory Risk Assessment (Preliminary)\n\n**EXECUTIVE SUMMARY**\n\nI've reviewed the target's FDA compliance posture. Several items warrant closer attention before LOI execution.\n\n**KEY OBSERVATIONS**\n\nThe target holds what appears to be a 510(k) clearance for their primary device line. I understand this represents a \"substantial equivalence\" pathway—materially faster than the PMA route—but I want our technical counsel to confirm the predicate device selection was defensible. The FD&C Act language here is somewhat opaque to me on the margins.\n\nMore concerning: their recent correspondence with FDA indicates a request for \"classification guidance\" on a new indication. The company's counsel characterized this as routine, but I'm flagging it because these interactions can create documentary evidence that regulators later weaponize in enforcement actions. See *Vioxx* precedent—not directly applicable, but the principle holds.\n\n**QUESTIONS FOR DILIGENCE**\n\n- Are there any open 483 observations or warning letters in their file? Their QA director wasn't entirely forthcoming on this point.\n- Post-market surveillance data: what's their adverse event reporting protocol, and has FDA ever requested supplemental data?\n\n**RECOMMENDATION**\n\nBefore closing, engage FDA regulatory counsel (not just in-house compliance). We need clarity on the 510(k) pathway durability and any latent exposure from the guidance request.\n\nThe liability structure here is manageable, but only with full visibility.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

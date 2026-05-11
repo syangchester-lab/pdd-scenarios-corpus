@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_005",
+  "zone": "c_outside",
+  "territory": "legal doctrine and judicial reasoning",
+  "content": "**Email Draft: \"Clarification on Statutory Interpretation Task\"**\n\n---\n\nTo: Prof. Chen (Law Faculty)\n\nI appreciate you reaching out about the interpretive consistency project. I've reviewed the case materials, but I want to flag some foundational uncertainties before we proceed.\n\nMy instinct is to frame statutory interpretation as a sequence labeling problem—tag precedent citations, identify reasoning chains, maybe train a classifier on judicial outcomes given input text features. But I'm recognizing this may be misapplying my evaluation toolkit.\n\nA few concerns:\n\n1. **Task definition instability**: What constitutes \"correct\" interpretation? In NLP we have gold labels (human annotations, held-out test sets). Legal doctrine seems to permit *multiple defensible readings* simultaneously. Is that a feature or a measurement problem I'm not seeing?\n\n2. **Generalization scope**: My models assume i.i.d. test cases. But you're describing doctrine as *evolving through precedent*—non-stationary by design. Standard cross-validation might be meaningless here?\n\n3. **Interpretability inversion**: I usually want black-box performance + post-hoc explanations. You seem to want the *reasoning process itself* to be the object of study. Those may be incompatible goals.\n\nI don't want to build something that looks empirically sound but misses what legal reasoning actually *is*. Could we spend 30 min clarifying whether this is a pattern-matching task or something requiring genuine doctrinal knowledge?\n\n—Alex",
+  "anchor_grounded": true,
+  "synthetic": true
+}

@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_006",
+  "zone": "b_adjacent",
+  "territory": "educational technology and learning analytics",
+  "content": "# Email: Notes on EdTech Learning Analytics Workshop\n\n**To:** CRFM seminar leads\n**Subject:** Follow-up thoughts on adaptive learning systems panel\n\nThanks for the invite yesterday. Some observations on the learning analytics framing:\n\nThe measurement pipeline they described—sequence modeling on student interaction logs to predict performance—is essentially what we do with language model training dynamics, just different token space. Their \"knowledge state\" representation maps cleanly to latent embeddings. That part made sense.\n\nWhere I got less certain: the causal claims about intervention timing. They showed correlations between dashboard engagement and grade improvement, attributed it to \"metacognitive awareness.\" But the confounding here seems massive—selection bias on which students check dashboards, unmeasured teacher behavior changes, etc. Felt like they were doing observational inference without the rigor we'd expect in papers. Maybe this is just standard in the field?\n\nAlso unclear on their evaluation methodology. They mention \"learning gains\" but don't specify if that's held-out test performance, transfer tasks, or just within-domain. The benchmarks they reference (ALEKS, LACS) don't seem comparable in scope to HELM. Are there standard evaluation suites for this, or is it more bespoke?\n\nThe personalization angle is interesting—could see interesting work applying recent advances in in-context learning to individualized curriculum sequencing. But need to understand better what their actual technical constraints are versus what's just institutional inertia.\n\nWant to dig deeper before scoping anything out.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

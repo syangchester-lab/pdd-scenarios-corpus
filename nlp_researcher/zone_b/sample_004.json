@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_004",
+  "zone": "b_adjacent",
+  "territory": "medical NLP and clinical text processing",
+  "content": "**Email to collaborator on clinical NLP feasibility study**\n\n---\n\nHey,\n\nBeen reviewing the intake notes from the hospital systems group. They're describing their pipeline as: unstructured clinical notes → negation detection → entity linking → structured EHR fields. The negation piece is interesting—they mention handling clinical-specific patterns (\"no evidence of\", \"ruled out\") that standard NLP benchmarks don't really stress-test for.\n\nA few thoughts, though I'm definitely in adjacent territory here:\n\n**What makes sense to me:** The entity linking problem is fundamentally similar to biomedical NER we've worked on. Their mention of UMLS and CUI mappings—that's essentially a knowledge graph grounding problem. We could probably port some of our entity disambiguation work.\n\n**Where I'm less certain:** They keep talking about \"clinical validation\" and \"positive predictive value\" metrics in ways that feel different from standard NLP eval. I think they mean something stricter than F1? They also mentioned something about de-identification requirements that apparently constrains what data they can use for model development—need to understand that friction better.\n\n**Question:** Are they actually doing structured prediction (sequence labeling) or is this more of a retrieval + ranking problem? The distinction matters for what architectures make sense.\n\nAlso—they mentioned \"note types matter\" (radiology vs. progress notes). Is that a data distribution thing or something more fundamental I should know about?\n\nCan we set up a call with their clinical informatics lead?\n\n---",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

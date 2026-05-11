@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_002",
+  "zone": "b_adjacent",
+  "territory": "legal AI and computational law",
+  "content": "# Notes on \"Legal Domain Adaptation & LLM-Based Contract Review\"\n\nSkimmed the paper this morning. Some solid signal here on domain transfer, but I'm flagging where my read gets surface-level.\n\n**What tracks for me:**\n\nThe evaluation setup is actually well-designed — they're using stratified test sets across contract types (which mirrors what we do with NLU benchmarks). Their F1 scores on clause extraction (0.87 across domains) suggest the base model isn't just memorizing. The ablation on prompt engineering vs. fine-tuning is exactly the right question to ask. That's rigorous.\n\n**Where I'm less confident:**\n\nThe \"legal accuracy\" metric — they define it as agreement with three licensed attorney annotators. That's better than nothing, but I'd want to understand their inter-annotator agreement stats more carefully. Are they measuring kappa? Is 87% extraction accuracy actually *legally sufficient*? I genuinely don't know what the downstream cost of a false negative looks like in contract law. In NLP we have benchmarks; what's the equivalent here?\n\nAlso, their discussion of \"interpretability for legal reasoning\" feels hand-wavy. They mention attention visualization, but contracts involve long-range dependencies and implicit domain knowledge. Whether attention heads actually capture *legal reasoning* or just surface-level token associations — that's an open question in our field too, but it matters differently here.\n\nWorth deeper engagement with domain experts before deployment claims.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

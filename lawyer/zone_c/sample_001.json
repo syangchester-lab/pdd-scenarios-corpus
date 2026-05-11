@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_001",
+  "zone": "c_outside",
+  "territory": "clinical medicine and treatment protocols",
+  "content": "**INTERNAL MEMO**\n\n**TO:** Healthcare Compliance Task Force\n**FROM:** James Chen, Senior Corporate Counsel\n**RE:** Review of Proposed Cardiology Treatment Protocol—URGENT FLAG\n**DATE:** March 14, 2024\n\n---\n\nI've been asked to review the attached cardiology protocol for regulatory exposure. I need to flag immediately that **I'm outside my competence zone here**, but I'm applying standard risk-framework analysis:\n\n**Initial observations:**\n\nThe protocol recommends beta-blockers as first-line for post-MI patients, with escalation criteria tied to ejection fraction thresholds. From a *liability* standpoint, I note:\n- Clear documentation of decision-rationale ✓\n- Deviation pathway defined ✓\n- Appears to track published guidelines (AHA/ACC cited)\n\n**However—and this is critical—I cannot assess whether the clinical sequencing itself is sound.** The memo references \"titration windows\" and \"hemodynamic monitoring parameters\" that I'm treating as documented precedent, but I have zero ability to validate whether those windows are medically appropriate or whether the parameter thresholds reflect current evidence.\n\n**What I can do:** Ensure the protocol is documented defensibly, check credentialing, verify informed consent language.\n\n**What I cannot do:** Opine on whether the dosing schedule or monitoring intervals are clinically optimal.\n\n**Recommendation:** This needs review by your Chief Medical Officer or external cardiology counsel before rollout. I'm flagging the framework; you need the medicine.",
+  "anchor_grounded": true,
+  "synthetic": true
+}

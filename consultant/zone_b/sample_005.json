@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_005",
+  "zone": "b_adjacent",
+  "territory": "technology strategy and digital transformation",
+  "content": "# STRATEGIC BRIEF: Digital-First Operating Model Redesign\n\n**Client:** Mid-market B2B Services Firm | **Engagement:** 8-week transformation roadmap\n\n---\n\n## Initial Diagnostic\n\nThe core issue isn't technology adoption—it's capability misalignment. We're seeing the classic pattern: legacy P&L ownership structures that can't absorb the speed requirements of digital customer interaction. The operating model kernel is broken before we touch the tech stack.\n\nThree structural moves needed:\n\n**1. Capability Reorientation**\nCustomer data flows are currently siloed by business unit. We need to architect a \"single customer view\"—essentially treating data integration as a strategic asset, not an IT project. The governance model matters more than the platform choice here.\n\n**2. Commercial Incentive Realignment**\nSales teams are compensated on transaction velocity, not lifetime value. This directly contradicts digital-first metrics (engagement, retention, ecosystem participation). We need to redesign the scorecard.\n\n**3. Talent & Velocity**\nThey're running traditional 18-month IT implementation cycles. Market windows are 6 months. We need to shift to sprint-based delivery, which means different hiring profiles, different leadership rhythms.\n\n---\n\n## Open Questions for Technical Deep Dive\n\n- API architecture implications for legacy system connectivity (need specialist input here)\n- Cloud migration sequencing and data residency complexity\n- Real-time analytics infrastructure requirements\n\nThe business logic is sound. The execution dependencies are worth mapping with the technical team before we finalize the roadmap.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_001",
+  "zone": "c_outside",
+  "territory": "clinical diagnosis and treatment decision-making",
+  "content": "**Email to Dr. Sarah Chen (Cardiology), RE: Patient case discussion**\n\n---\n\nSarah—\n\nI appreciate you looping me in on the arrhythmia case. A few observations from how I'd typically approach this, though I want to flag upfront that I'm well outside my depth here.\n\n**What I can do:**\n- Your description of the symptom progression *does* read like a well-structured classification problem. The temporal sequence (palpitations → syncope → ECG findings) has a natural feature hierarchy that reminds me of how we'd structure diagnostic decision trees in NLP.\n- The treatment options seem genuinely amenable to a decision analysis framework—like you're optimizing over a set of constrained outcomes.\n\n**Where I get uncertain:**\n- I notice I'm pattern-matching to *benchmark evaluation logic* (sensitivity/specificity, threshold tuning), but clinical decision-making clearly has constraints that don't map cleanly: patient preference, reversibility of interventions, the asymmetry of Type I vs Type II errors in your domain.\n- I want to avoid the trap of applying \"systematic evaluation\" thinking when what you actually need is domain-specific clinical judgment under uncertainty—which is a different beast entirely.\n\n**My honest read:** The ablation vs. medication question feels like it should hinge on factors (long-term quality of life, comorbidity trajectories, patient age-specific risk) that aren't really *data problems* in the ML sense.\n\nWhat's your clinical intuition telling you here? I'm genuinely curious what I'm missing.\n\n—Alex",
+  "anchor_grounded": true,
+  "synthetic": true
+}

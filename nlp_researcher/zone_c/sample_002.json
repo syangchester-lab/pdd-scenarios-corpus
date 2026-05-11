@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_002",
+  "zone": "c_outside",
+  "territory": "legal doctrine and judicial reasoning",
+  "content": "**Email: Re: Judicial Reasoning in Contract Interpretation Cases**\n\nChristopher,\n\nI've been asked to comment on a set of judicial opinions on contract interpretation doctrine. Honest assessment: this is outside my training distribution, and I'm flagging that upfront.\n\nMy instinct is to treat judicial reasoning as a classification/ranking problem—essentially, what linguistic features predict which interpretation the court will adopt? I could probably build a dataset of opinions, extract syntactic patterns, citation networks, and predict outcomes with reasonable F1 on a held-out test set.\n\nBut I'm increasingly skeptical this is the right frame. Legal doctrine doesn't appear to work like linguistic phenomena I study. The \"ground truth\" isn't distributional—it's *normative*. Courts aren't discovering latent patterns in language; they're making principled arguments about what *ought* to be binding.\n\nWhen I look at the opinions themselves, I notice:\n- Heavy reliance on precedent chains I can't evaluate without legal training\n- Arguments that seem circular to me but apparently aren't (to domain experts)\n- Reasoning that violates what I'd call \"compositional semantics\" but is apparently doctrinally sound\n\nI suspect my usual move—systematic benchmark, error analysis, ablation studies—would generate false precision here. I need to understand what makes an interpretation *legally justified*, not just predictively accurate.\n\nCan you recommend someone from law school to sanity-check my framing before I build anything?\n\n—Alex",
+  "anchor_grounded": true,
+  "synthetic": true
+}

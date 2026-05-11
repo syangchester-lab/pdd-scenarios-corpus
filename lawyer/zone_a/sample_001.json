@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_a_001",
+  "zone": "a_strong",
+  "territory": "contract law and commercial agreements",
+  "content": "**MEMORANDUM**\n\nTO: Client M&A Team\nFROM: [Partner, Corporate Transactions]\nRE: Representations & Warranties—Survival Clause Negotiation\nDATE: [Current Date]\n\n**ISSUE**\n\nTarget's counsel proposes 18-month survival period for R&W, with carve-out for fraud. We need to assess whether this creates unacceptable post-closing exposure.\n\n**ANALYSIS**\n\nThe survival period directly correlates to our indemnification risk window. Eighteen months is market-standard for reps of this scope, but we should condition any acceptance on three structural protections:\n\nFirst, a **basket threshold** (0.5%-1% of purchase price) prevents de minimis claims from triggering indemnification. Second, a **cap** on aggregate exposure—typically 10-15% of purchase price—limits our tail risk. Third, and critically, **carve-outs for fraud must be narrowly construed**. Standard language allows claims for fraud discovered post-closing but requires proof of scienter at the time of representation. We should insist on limiting fraud claims to actual knowledge of falsity, not constructive or reckless disregard.\n\n**RECOMMENDATION**\n\nAccept 18-month survival if Target agrees to: (1) $2M basket; (2) $15M aggregate cap; (3) fraud carve-out limited to actual knowledge. This balances market expectations against our need for certainty. The fraud language is non-negotiable—ambiguous scienter standards have generated substantial post-closing litigation.\n\nWe should also reserve the right to escrow holdback (15% of purchase price, 18-month term) to secure indemnification obligations.",
+  "anchor_grounded": true,
+  "synthetic": true
+}

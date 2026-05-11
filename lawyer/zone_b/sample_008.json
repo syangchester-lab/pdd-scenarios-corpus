@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_008",
+  "zone": "b_adjacent",
+  "territory": "technology IP and AI/software legal frameworks",
+  "content": "**MEMORANDUM**\n\n**TO:** M&A Due Diligence Team\n**FROM:** James Chen, Corporate Group\n**RE:** Target's AI/ML IP Portfolio — Preliminary Assessment\n**DATE:** March 14, 2024\n\nI've reviewed the technology schedules. Several observations:\n\n**Ownership/Chain of Title:** Clean. Assignments from founding engineers properly executed; contractor IP indemnities in place. Standard stuff.\n\n**Patent Portfolio:** 47 issued, 23 pending. Claims appear to cover training methodologies and output optimization. I flagged two applications with overlapping scope—patent counsel should coordinate prosecution, though frankly the distinction between what constitutes patentable subject matter in this space remains... contested. The 101 landscape is still settling. Our outside tech IP firm can advise depth here.\n\n**Licensing Exposure:** This is where I want scrutiny. They're licensing open-source components (Apache, TensorFlow derivatives). I've seen the compliance matrix. My concern: the **downstream integration risk**. If their proprietary model architecture incorporates GPL-licensed elements—even indirectly—our indemnification exposure broadens considerably. The \"derivative work\" question in neural network contexts isn't settled law. I need our software licensing specialist to validate whether current integration actually triggers reciprocal disclosure obligations.\n\n**Trade Secrets:** Source code, training datasets, model weights. Standard confidentiality protocols appear adequate, though I'd want independent assessment of their actual data governance practices—that's operational, not legal.\n\nRecommend: Full technical IP audit before signing definitive agreement.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_003",
+  "zone": "c_outside",
+  "territory": "legal doctrine and case law",
+  "content": "**INTERNAL MEMO: PRELIMINARY STRATEGIC ASSESSMENT**\n\n**Re: Client Request – Antitrust Litigation Strategy, State v. TechCorp**\n\n---\n\nI've reviewed the case materials and want to flag my uncertainty upfront: antitrust doctrine sits well outside my expertise. That said, here's my initial strategic framing:\n\n**The Core Kernel Problem:**\nThe client faces a coherence challenge between three competing narratives:\n1. *Predatory conduct frame* (DOJ positioning)\n2. *Competitive innovation frame* (defense positioning)  \n3. *Market definition ambiguity* (the actual leverage point)\n\n**Strategic Intent Hypothesis:**\nRather than litigating fact-patterns case-by-case, the client should establish *which definition of the relevant market* becomes self-reinforcing in discovery. This is analogous to Clayton's job-to-be-done framework—what job does the court need the market definition to perform?\n\n**Immediate Uncertainty:**\nI cannot assess whether the *Sherman Act Section 2* jurisprudence has shifted post-*FTC v. Microsoft* in ways that make this framing legally coherent. The precedent density here exceeds my read-depth.\n\n**Recommendation:**\nPair this strategic mapping with antitrust counsel immediately. I'm flagging the *frame* we should stress-test, but the legal doctrine requirements are not mine to validate.\n\nThe integration happens in the collaboration, not in my independent analysis.",
+  "anchor_grounded": true,
+  "synthetic": true
+}

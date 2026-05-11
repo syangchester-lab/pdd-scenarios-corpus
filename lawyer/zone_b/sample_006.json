@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_006",
+  "zone": "b_adjacent",
+  "territory": "fintech regulation and financial compliance",
+  "content": "**MEMORANDUM**\n\nTO: Client Compliance Committee\nFROM: [Partner, Corporate Practice]\nRE: Preliminary Assessment – Digital Asset Custody Framework\nDATE: March 14, 2024\n\nFollowing our discussion on custody arrangements for client-held digital assets, I've reviewed the relevant regulatory guidance. Here's my initial read:\n\n**Regulatory Positioning**\n\nThe SEC's custody rule framework (Rule 15c2-1) contemplates qualified custodians, but application to crypto-native assets remains unsettled. OCC guidance on bank involvement is permissive but—and I want to flagged this clearly—the technical mechanics of \"cold storage\" versus \"hot wallet\" segregation aren't domains where I have the granular expertise our compliance team possesses. That said, from a *regulatory authority* perspective, we're seeing consistent messaging: custody must demonstrate independent verification and client access rights. That's your anchor.\n\n**Exposure Points**\n\nWhere I'm on firmer ground: the liability allocation mechanisms. Your custody agreement needs clear indemnification language around smart contract failures or operational incidents. That's conventional risk-transfer architecture, but applied to novel infrastructure.\n\n**Recommendation**\n\nBefore we finalize documentation, I'd recommend a technical deep-dive with your systems team on the actual custody infrastructure—which protocols, which validators, redemption mechanics. I can negotiate the legal framework once I understand what we're actually governing.\n\nHappy to discuss further.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

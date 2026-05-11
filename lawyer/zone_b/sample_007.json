@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_007",
+  "zone": "b_adjacent",
+  "territory": "healthcare regulation and FDA compliance",
+  "content": "**MEMORANDUM**\n\nTO: Client M&A Team\nFROM: [Corporate Partner]\nDATE: March 14, 2024\nRE: Target Company FDA Compliance—Preliminary Risk Assessment\n\nI've reviewed the target's quality assurance documentation and product submission history. Several observations:\n\n**Structural/Business Layer (Confident)**\n- 510(k) pathway appears appropriate for their Class II devices; submissions show consistent pre-market notification strategy\n- Their regulatory affairs function is reasonably resourced—dedicated submissions team, external counsel on retainer\n- No apparent Pattern of warning letters or enforcement actions in CBER/CDRH databases\n\n**Technical Compliance (Flagging Uncertainty)**\nThe target's manufacturing protocols reference GMP compliance and something called \"design controls validation\"—this appears material to FDA's predicate device assessment, but I want to flag: *I'm reading from their SOPs, not independently assessing adequacy.* Their QA director can speak to whether those controls actually map to 21 CFR Part 11 requirements or if there's exposure there.\n\n**Specific Concern**\nTheir labeling for the [product category] includes claims around \"clinical outcomes\"—I need clarity on whether these cross into drug classification territory. If so, NDA pathway implications are substantial.\n\n**Recommendation**\nEngage specialized FDA counsel (Hyman Phelps, Covington, or equivalent) for technical due diligence before closing. This isn't standard M&A risk—their interpretation directly affects post-acquisition liability.\n\nHappy to discuss.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

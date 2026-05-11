@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_001",
+  "zone": "b_adjacent",
+  "territory": "medical NLP and clinical text processing",
+  "content": "**Email to Collaborators: Clinical NLP Feasibility Check**\n\n---\n\nI've been reviewing the clinical documentation pipeline proposal, and I want to flag some architectural questions before we commit resources.\n\nThe core task—extracting structured entities from discharge summaries and clinical notes—maps cleanly onto standard sequence labeling. We'd likely see strong baselines with BiLSTM-CRF or transformer-based tagging (BERT fine-tuning). The evaluation methodology should be straightforward: precision/recall against manually annotated gold standard, probably stratified by entity type.\n\nWhere I'm less certain: the clinical team mentions \"temporal reasoning across notes\" and something about \"medication reconciliation logic.\" I understand *why* this matters operationally, but I'm not sure whether this is (a) a downstream task we sequence after extraction, (b) something requiring integrated modeling, or (c) a data/preprocessing problem that's invisible to us. Need to push on that.\n\nAlso—and I'm flagging this as genuine uncertainty—there's regulatory language around PHI handling and validation workflows that I'm not fluent in. The annotation process apparently requires clinician review at multiple stages, which is different from standard crowdsourcing. This might constrain our active learning strategy in ways I don't fully appreciate yet.\n\nBefore we scope the benchmark, I'd want to understand: what counts as failure in this domain? In academic NLP, we optimize F1. But clinical adoption probably has asymmetric costs (false positives vs. false negatives), and I suspect that varies by entity type.\n\nLet's schedule time with the clinical team to map this out properly.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

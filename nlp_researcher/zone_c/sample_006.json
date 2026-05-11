@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_006",
+  "zone": "c_outside",
+  "territory": "business strategy and financial analysis",
+  "content": "**Email: RE: Investor Deck Review - SaaS Unit Economics**\n\nThanks for the draft. I've read through the financial projections and want to flag some concerns, though I should note upfront: quantitative strategy isn't my primary domain.\n\nThat said, a few observations from an evaluation methodology perspective:\n\n1. **Benchmark contamination risk**: Your \"comparable company analysis\" cites three public SaaS firms. But these are cherry-picked post-success cases. Aren't you selecting on the dependent variable here? The proper baseline should include failed attempts in the same market segment.\n\n2. **Metric definition**: The deck uses \"ARR growth\" and \"CAC payback\" somewhat interchangeably. These aren't the same construct. I'd want explicit operationalization—how are you measuring CAC? Fully-loaded or blended? This affects reproducibility of the analysis.\n\n3. **Ablation study missing**: You claim product-led growth drives conversion, but I don't see evidence isolating that from cohort effects or seasonal confounds. What's the counterfactual? Have you run any A/B test or controlled comparison?\n\nI recognize these might be standard business practice that I'm just not fluent in. But from a rigor standpoint, the causal claims feel underspecified. \n\nWould it help if I reviewed the statistical modeling instead? Or should we get someone from the business team to walk me through the domain conventions here?\n\n—",
+  "anchor_grounded": true,
+  "synthetic": true
+}

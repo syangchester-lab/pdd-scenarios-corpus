@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_007",
+  "zone": "c_outside",
+  "territory": "clinical diagnosis and treatment decision-making",
+  "content": "**Email draft to collaborator (unsent)**\n\n---\n\nSubject: Quick take on diagnostic decision support—flagging my uncertainty here\n\nSarah,\n\nI looked over the clinical protocol document you sent. A few observations, but I want to be upfront: this is well outside my wheelhouse, so treat this as naive outside perspective only.\n\n**What I notice:**\n- The diagnostic tree structure is interesting from a *representation* angle—looks like a partially-ordered decision graph, which we could potentially model as a Bayesian network or learned classifier\n- The treatment selection logic seems rule-based with some thresholding on lab values—reminds me of how we'd structure a policy network, except the \"reward function\" here is... patient outcomes? Clinical efficacy? (This is where I'm clearly out of depth.)\n\n**What I'm uncertain about:**\n- You mention \"clinical judgment\" as a final override. I can't evaluate whether that's appropriate here or a source of unwanted variance. In my domain we'd flag that as a confound. But I suspect medicine *needs* that flexibility in ways my field doesn't.\n- The label distribution on your training cases—are there class imbalance issues? Selection bias from which patients got which workups? I'd want to see that, but I also don't know if those are even the right questions to ask in clinical validation.\n\nCan we schedule time with someone from your team who actually does diagnosis? I don't want to pattern-match this onto ML frameworks and miss something critical about how clinical reasoning actually works.\n\n—",
+  "anchor_grounded": true,
+  "synthetic": true
+}

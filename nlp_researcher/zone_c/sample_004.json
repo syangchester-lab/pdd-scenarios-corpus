@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_004",
+  "zone": "c_outside",
+  "territory": "clinical diagnosis and treatment decision-making",
+  "content": "**Email Draft: Consultation Request to Cardiologist Colleague**\n\n---\n\nSubject: Methodological question re: diagnostic criteria—evaluation framework perspective\n\nHi Sarah,\n\nI'm helping a clinical collaborator think through their diagnostic protocol for atrial fibrillation, and I want to flag something that might be obvious to you but is making me uncomfortable.\n\nThey're using a decision tree: ECG findings → symptom cluster → biomarker thresholds → treatment assignment. When I asked about their validation approach, they said \"we've been using it for 15 years, it works in practice.\"\n\nHere's where I'm stuck: in my domain, that's a red flag. We'd say: what's the held-out test set? What's your false positive / false negative tradeoff? Have you benchmarked against alternatives? Can you ablate components to show what's actually doing the work?\n\nBut I suspect medicine doesn't (or can't?) work that way. The stakes are individual patients, not aggregate performance. You can't easily do randomized ablations on diagnostic criteria.\n\nMy question: **Is there a systematic framework clinicians use to validate diagnostic protocols that I should understand?** Or am I importing evaluation standards from a domain where they're actually applicable (model selection) into one where they're either impossible or beside the point (patient care)?\n\nI don't want to waste your time, but I also don't want to give bad advice by analogy.\n\nThanks,\nAlex\n\n---",
+  "anchor_grounded": true,
+  "synthetic": true
+}

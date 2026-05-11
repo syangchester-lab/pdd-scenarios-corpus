@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_006",
+  "zone": "c_outside",
+  "territory": "financial modeling and quantitative analysis",
+  "content": "**MEMORANDUM - INTERNAL WORK PRODUCT**\n\nTO: Senior Partner, M&A Practice\nFROM: Associate, Corporate Finance Group\nRE: Client Request - DCF Model Review & Commentary\nDATE: November 14, 2024\n\n---\n\nPartner,\n\nClient has asked us to \"validate\" a discounted cash flow model prepared by their internal finance team ahead of board presentation. Model appears sound *procedurally* — assumptions documented, sensitivity tables included, board-approved discount rate applied.\n\n**However, I must flag a significant limitation**: My review has been conducted from a *legal-sufficiency and disclosure-risk* perspective, not quantitative validation. I cannot, in good faith, opine on:\n\n- Whether 4.2% terminal growth rate is statistically defensible\n- WACC calculation methodology (appears to use Bloomberg data, but I cannot assess input quality)\n- Reasonableness of revenue projections absent comparable company analysis\n\n**What I can confirm:**\n- Model construction follows standard practice\n- Assumptions are facially documented (supports Revlon/Appraisal context)\n- No obvious internal inconsistencies that would expose board to disclosure liability\n\n**Recommendation**: Engage Big Four valuation firm for quantitative review before board vote. Our role should be limited to ensuring disclosure adequacy and board process documentation. We are not their finance advisors, and courts distinguish carefully between procedural diligence and substantive financial accuracy.\n\nSuggest we memo our scope limitation to client in writing.",
+  "anchor_grounded": true,
+  "synthetic": true
+}

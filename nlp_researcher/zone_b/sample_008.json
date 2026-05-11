@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_008",
+  "zone": "b_adjacent",
+  "territory": "legal AI and computational law",
+  "content": "# Email: Re: HELM-style evaluation framework for contract review systems\n\nThanks for the pointer to that new contract analysis benchmark. I've been skimming the methodology and have some thoughts, though I should flag upfront that computational law isn't my primary area.\n\nThe framing around \"legal task decomposition\" is interesting—reminds me of how we think about NLU subtasks. Their taxonomy (clause extraction, obligation identification, risk flagging) maps reasonably onto a pipeline approach. I'd want to see ablations though. How much does performance on \"obligation identification\" actually correlate with downstream contract review accuracy? We've learned hard lessons about task-level metrics not predicting end-to-end performance.\n\nWhat concerns me more is the evaluation protocol. They're using lawyer agreement rates as ground truth, which is methodologically sound, but—and I'm genuinely uncertain here—how much *should* we expect inter-annotator agreement in law? In NLP we typically target 0.80+ Kappa, but legal interpretation seems inherently more contestable. Are they doing anything to distinguish \"genuine ambiguity in the law\" from \"annotator disagreement\"?\n\nAlso their test set construction: 500 contracts from \"publicly available sources.\" That's quite small by our standards, and the domain coverage is unclear. Generalization across contract types, jurisdictions, temporal drift—these feel important but I don't see systematic treatment.\n\nWorth another read, but I'd push back on their claims about robustness until we see more rigorous evaluation design.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

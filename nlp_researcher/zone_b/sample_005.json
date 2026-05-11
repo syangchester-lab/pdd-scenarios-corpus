@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_005",
+  "zone": "b_adjacent",
+  "territory": "legal AI and computational law",
+  "content": "**Email to CRFM collaborators**\n\n---\n\nSubject: Thoughts on the \"legal reasoning\" benchmark proposal + some questions\n\nThanks for looping me in on the computational law initiative. I've read through the problem statement and I think there's something genuinely interesting here about *formalization* and *consistency checking* that maps onto our existing evaluation frameworks.\n\nA few initial reactions:\n\n**What I think I understand:** The appeal of treating statute interpretation as a structured prediction problem—you have input (case facts, precedent) → output (ruling/interpretation). This is procedurally similar to semantic parsing or legal document classification, which we could instrument with HELM-style evaluation. The consistency metrics across conflicting precedents also feel like they're asking for something like our faithfulness benchmarks.\n\n**Where I'm less certain:** The framing around \"legal reasoning\" itself. I keep seeing it used to mean different things—statutory construction, case-based reasoning, argument generation, compliance checking. Are these fundamentally different tasks that need different evaluation regimes? Or are people conflating them because the domain is new?\n\nAlso, I don't fully grasp the distinction between what computational law people mean by \"interpretability\" (tracing judicial reasoning?) versus what we mean in the ML sense. Those might be orthogonal problems.\n\n**My ask:** Before we design benchmarks, could we get clarity on what the actual failure modes are in practice? That would help me assess whether this is a representation learning problem or something more about domain knowledge formalization.\n\n—",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

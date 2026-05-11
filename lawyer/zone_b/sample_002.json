@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_002",
+  "zone": "b_adjacent",
+  "territory": "technology IP and AI/software legal frameworks",
+  "content": "**MEMORANDUM**\n\nTO: Client Investment Committee\nFROM: [Corporate Partner]\nRE: IP Exposure - Proposed AI-Assisted Contract Review Platform\nDATE: [Current Date]\n\n**EXECUTIVE SUMMARY**\n\nWe've reviewed the tech team's proposal for internal deployment of an AI model trained on our historical contract database. Several structural and risk points warrant attention before rollout:\n\n**OWNERSHIP & LICENSING**\n\nThe training dataset comprises our proprietary agreements—client work product potentially subject to confidentiality obligations. We need explicit audit of which agreements can be used without triggering consent requirements. Standard IP assignment language in our engagement letters *should* cover this, but I'd recommend our tech counsel confirm the model's \"derivative work\" status under copyright doctrine. This is somewhat unsettled territory.\n\n**LIABILITY ARCHITECTURE**\n\nThe vendor's terms disclaim liability for output accuracy. That's market-standard, but our use case is different—we're relying on the system's suggestions in live work. If the platform misses a material clause and we miss it downstream, our errors & omissions carrier will argue we failed to maintain our standard of care. The indemnity structure needs tightening.\n\n**REGULATORY FOOTPRINT**\n\nI'm less certain here, but SEC/bar ethics guidance on AI-assisted legal work is still developing. We should confirm whether disclosure to clients is required, and whether the system creates any inadvertent conflicts screening issues.\n\n**RECOMMENDATION**\n\nProceed with deployment, but require: (1) confidentiality audit; (2) enhanced vendor indemnity; (3) internal documentation of our QA protocols.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

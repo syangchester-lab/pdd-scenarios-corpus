@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_007",
+  "zone": "c_outside",
+  "territory": "clinical medicine and treatment protocols",
+  "content": "**CONFIDENTIAL ATTORNEY MEMORANDUM**\n\nTO: File\nFROM: M. Chen, Senior Corporate Counsel\nRE: Review of Proposed Cardiology Treatment Protocol — St. Luke's Medical Center\nDATE: March 14, 2024\n\n**PRELIMINARY OBSERVATIONS & FLAGGED UNCERTAINTIES**\n\nI've reviewed the attached clinical protocol for post-MI management (Dr. Patel's submission). Several threshold issues require immediate clarification before this office can provide meaningful counsel:\n\n1. **Evidentiary Standard Mismatch**: The protocol cites \"clinical consensus\" and \"standard of care\" but references studies I cannot independently verify. In M&A due diligence, we'd demand FDA approvals, published peer review, liability insurance coverage. Here, I'm uncertain whether that framework applies to internal clinical guidelines.\n\n2. **Causation & Foreseeability**: The document discusses \"anticipated complications\" but doesn't articulate risk-allocation mechanisms. From a tort-defense perspective, this creates exposure. However, I recognize this may be a medical judgment question, not a legal one.\n\n3. **Recommendation Deferred**: I cannot responsibly opine on whether the troponin thresholds or beta-blocker sequencing are appropriate. That requires cardiology expertise I don't possess. \n\n**ACTION ITEM**: Recommend hospital obtain independent clinical peer review before implementation. Our office can address liability frameworks, informed consent documentation, and regulatory compliance once clinical validity is established by qualified practitioners.\n\nThis is not my domain.",
+  "anchor_grounded": true,
+  "synthetic": true
+}

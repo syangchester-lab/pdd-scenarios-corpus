@@ -1,0 +1,8 @@
+{
+  "sample_id": "zone_c_003",
+  "zone": "c_outside",
+  "territory": "business strategy and financial analysis",
+  "content": "# Email: Urgent Input Needed on Valuation Framework\n\n**To:** Sarah Chen (Finance)  \n**From:** Alex Rivera (NLP Lab)  \n**Re:** Discounted Cash Flow Model — Methodological Questions\n\nSarah,\n\nI've been asked to review the DCF valuation for the Series B round, and I need to flag some concerns about the framework before I sign off.\n\nLooking at the 5-year revenue projection: the model assumes 35% YoY growth declining linearly. I don't see the justification document. Is there a held-out validation set? Or—I assume you have comparable companies analysis, but how are you handling the multiple hypothesis problem here? With 12 free parameters in the growth curve alone, couldn't you fit almost any trajectory post-hoc?\n\nAlso, the terminal value calculation (perpetuity at 3% growth): this feels like an arbitrary anchor. Have you done sensitivity analysis across different discount rates? I sketched out what happens if we perturb the WACC by ±50bps and the valuation swings by $40M. That seems... unstable?\n\nI'm genuinely uncertain here—this isn't my domain. But the epistemological structure feels underspecified. In ML we'd call this \"insufficient ablation.\" You're making strong claims (intrinsic value = $180M) from a model with many moving parts and limited external constraints.\n\nCould we set up time to walk through the assumptions? I want to understand what pins down the estimate, not just the final number.\n\n—Alex",
+  "anchor_grounded": true,
+  "synthetic": true
+}

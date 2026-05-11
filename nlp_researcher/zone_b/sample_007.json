@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_007",
+  "zone": "b_adjacent",
+  "territory": "medical NLP and clinical text processing",
+  "content": "# Notes on Clinical NLP Workshop — Evaluation Gaps\n\nAttended the AMIA informatics session yesterday on EHR note processing. A few observations:\n\n**What tracks with my priors:**\nThe core pipeline makes sense — tokenization, entity recognition, relation extraction. Their clinical BERT variant (SciBERT baseline + domain vocab) shows expected improvements on NER. Standard story: domain-specific pretraining helps. The evaluation methodology on i2b2 datasets is rigorous; they're not just reporting F1.\n\n**Where I'm less confident:**\nThere's a persistent gap between their benchmark performance (92% on medication extraction) and deployment accuracy they mention (~78% in production). They attribute this to \"document heterogeneity and temporal variation\" — which I believe, but I'd want to see the actual error analysis. Are they measuring on the same distribution? How much is truly OOD drift vs. annotation quality on their gold standard?\n\nThe clinical validation piece feels underdeveloped. One presenter mentioned IRR with clinicians at 0.71 kappa for their relation labels, then trained on that. That's... concerning? But I don't know if that's acceptable in this domain or if it's a red flag I should flag.\n\n**Open question I'll follow up on:**\nHow do they handle the liability/compliance angle? If a model misses a contraindication in an EHR, who's responsible? That's not a model architecture problem, but it shapes what \"good enough\" actually means. Seems orthogonal to my usual eval framework.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}

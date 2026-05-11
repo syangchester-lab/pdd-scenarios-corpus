@@ -1,0 +1,9 @@
+{
+  "sample_id": "zone_b_001",
+  "zone": "b_adjacent",
+  "territory": "healthcare business strategy and hospital system management",
+  "content": "**MEMO: PRELIMINARY DIAGNOSTIC — REGIONAL HOSPITAL NETWORK CONSOLIDATION**\n\n**TO:** Board Finance Committee  \n**FROM:** [Partner, Strategy]  \n**RE:** Acquisition Integration — St. Mary's + Riverside Systems  \n**DATE:** March 2024\n\n---\n\n**Initial Kernel Observation:**\n\nThis consolidation presents a classic capability-stacking play obscured by operational complexity. The core strategic intent should be: *dominant cost position in primary care + specialist referral lock-in across three counties*. That's defensible. What I'm seeing instead is a merger of two legacy cost structures without clear competitive asymmetry.\n\n**Three Structural Concerns:**\n\n1. **Revenue Synergy Myth** — Both systems claim 15% operating margin improvement post-close. This assumes patient volume stacking. I need clarity on: are we actually capturing share from competing networks, or just consolidating redundancy? The distinction is everything.\n\n2. **Clinical Integration Risk** — Credentialing timelines, EHR harmonization, physician compensation alignment. I understand the *business* levers here, but the clinical workflow dependencies feel underestimated. My question: do we have radiologists and surgeons who actually *need* to work across both campuses, or is this more administrative?\n\n3. **Payer Negotiation Leverage** — Larger footprint should improve Medicare Advantage positioning. But I'm flagging uncertainty: does market consolidation trigger antitrust review in this geography?\n\n**Recommendation:** Commission clinical operations deep-dive before financial close. We need to separate real synergy from cost-cutting theater.",
+  "anchor_grounded": true,
+  "synthetic": true,
+  "pdd_risk_zone": true
+}
